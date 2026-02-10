@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 Seatwork 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="SW2.JS"></script>
+    <style>
+        body{
+        background-image: url(https://i.pinimg.com/736x/4c/ff/29/4cff290c33a767572851d1d40c083f99.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: fixed;
+        background-position: center;
+        }
+        p{
+            color: rgb(255, 152, 170);
+            text-shadow: 5px 5px 6px #000000;
+        }
+        div{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-sm navbar navbar-light" style="background-color: #d68dbfc3;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="SW2.html"><img src="laptop picture.png" alt="OBMC Logo" style="height: 50px;"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            <div class="collapse navbar-collapse" id="mynavbar">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item" style="margin-right: 150px; margin-left: 100px; border-radius: 10px; background-color: rgba(225, 149, 164, 0.492);">
+                        <a class="nav-link" href="SW2.html">Home</a>
+                    </li>
+                    <li class="nav-item" style="margin-right: 150px; border-radius: 10px; background-color: rgba(225, 149, 164, 0.492);">
+                        <a class="nav-link" href="https://www.octagon.com.ph/collections/laptop">Store</a>
+                    </li>
+                    <li class="nav-item" style="margin-right: 150px; border-radius: 10px; background-color: rgba(225, 149, 164, 0.492);">
+                        <a class="nav-link" href="https://www.rtings.com/laptop/reviews/best/brands">Laptop Brands</a>
+                    </li>       
+                </ul>
+            </div>
+        </div>
+    </nav><br>
+    <p class="display-3 text-center">Calculates 20% Off!</p><br>
+    <p class="display-5 text-center">Enter Your Budget here:</p>
+    <form class="text-center"><br>
+        <input type="number" id="num1" placeholder="Enter here"><br>
+        <input type="button" onclick="percent20()" value="Compute"><br>
+    </form><br>
+    <div id="result" style="color: rgb(241, 82, 108);"></div>
+</body>
+</html>
